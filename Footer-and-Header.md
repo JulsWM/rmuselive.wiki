@@ -1,0 +1,1 @@
+The footer and header were a pain in my ass. It took a day to figure out why it wasn't rendering. When I finally found what I was missing it rendered just fine. I am a happy camper that it came out okay.
