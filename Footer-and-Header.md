@@ -1,1 +1,2 @@
 The footer and header were a pain in my ass. It took a day to figure out why it wasn't rendering. When I finally found what I was missing it rendered just fine. I am a happy camper that it came out okay.
+ Made some changes to the footer so the address, email, phone, and fax number render on page. I am still currently trying to get the navigation bar to actually do something.
