@@ -1,0 +1,1 @@
+Currently mapping out the Landing page for website. Made diagram of what should go into it. Will use it as a reference.
